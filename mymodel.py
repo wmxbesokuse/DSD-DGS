@@ -276,5 +276,3 @@ class TimeFreqNet(nn.Module):
         feat = torch.cat([t_feat, f_feat], dim=1)
         out = self.classifier(feat)
         return out
-
-#85.33
